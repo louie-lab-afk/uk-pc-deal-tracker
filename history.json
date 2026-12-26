@@ -1,317 +1,18 @@
 {
-  "gpu:rx 9070": [
+  "gpu:rx 9060 xt": [
     {
-      "id": "hukd-5048968",
-      "price": 584.29,
-      "metric": 584.29,
-      "title": "PowerColor Reaper AMD Radeon RX 9070 GRE 12GB GDDR6 Shipper / Seller Amazon Global",
+      "id": "hukd-5048985",
+      "price": 609.0,
+      "metric": 609.0,
+      "title": "Sapphire AMD Radeon RX 9060 XT NITRO+ 16GB Graphics Card",
       "ts": "2026-11-27T11:43:31.1755683Z"
     },
     {
-      "id": "hukd-5050343",
-      "price": 767.99,
-      "metric": 767.99,
-      "title": "ASUS AMD Radeon RX 9070 PRIME OC RDNA4 16GB GDDR6 Graphics Card",
-      "ts": "2026-11-28T02:53:17.4695319Z"
-    }
-  ],
-  "motherboard:b850": [
-    {
-      "id": "hukd-5047901",
-      "price": 156.99,
-      "metric": 156.99,
-      "title": "GIGABYTE B850 AORUS ELITE WIFI7 ICE Motherboard - AMD Ryzen 9000 Series CPUs, 14+2+2 Phases - 5% Cashback w/ Prime Young adults",
-      "ts": "2026-11-26T20:15:46.9389399Z"
-    },
-    {
-      "id": "hukd-5047930",
-      "price": 129.99,
-      "metric": 129.99,
-      "title": "ASUS TUF Gaming B850-E WiFi, AMD ATX Motherboard - 5% Cashback w/ prime young adults",
-      "ts": "2026-11-26T20:15:46.9389399Z"
-    },
-    {
-      "id": "hukd-5049190",
-      "price": 134.84,
-      "metric": 134.84,
-      "title": "ASUS TUF GAMING B850-PLUS WIFI AMD ATX Motherboard - Sold by Amazon EU - Delayed Dispatch",
-      "ts": "2026-11-27T11:43:31.1755683Z"
-    },
-    {
-      "id": "hukd-5066642",
-      "price": 96.53,
-      "metric": 96.53,
-      "title": "ASUS PRIME B850-PLUS WIFI, AMD ATX Motherboard",
-      "ts": "2026-12-16T14:56:30.535207Z"
-    },
-    {
-      "id": "hukd-5072033",
-      "price": 83.15,
-      "metric": 83.15,
-      "title": "ASUS PRIME B850-PLUS-CSM Motherboard ( AMD Socket AM5 / PCI-e 5.0 / 2.5GbE / DDR5 )",
-      "ts": "2026-12-22T23:35:59.9875018Z"
-    }
-  ],
-  "cpu:9950x3d": [
-    {
-      "id": "hukd-5052444",
-      "price": 473.99,
-      "metric": 473.99,
-      "title": "AMD Ryzen 9 9950X3D 16C CPU Processor ( 3D VCache / Retail / 3 Year Warranty )",
-      "ts": "2026-11-30T14:53:17.2164093Z"
-    }
-  ],
-  "nvme_ssd:4TB+": [
-    {
-      "id": "hukd-5047320",
-      "price": 417.35,
-      "metric": 104.34,
-      "title": "Acer Predator GM7000 Heatsink 4TB SSD, Gen4, NVMe M.2 SSD, DRAM, Up to 7400 MB/s, - Prime Exclusive - Sold by BIWIN Tech / FBA",
-      "ts": "2026-11-26T02:26:03.830845Z"
-    },
-    {
-      "id": "hukd-5050835",
-      "price": 419.99,
-      "metric": 105.0,
-      "title": "WD Blue SN5000 4TB Gen 4 NVMe SSD – 5,500MB/s Reads, 5-Yr Warranty",
-      "ts": "2026-11-28T18:59:41.0764302Z"
-    },
-    {
-      "id": "hukd-5073410",
-      "price": 465.34,
-      "metric": 116.34,
-      "title": "Kingston Technology NV3 4TB M.2 2280 NVMe SSD",
-      "ts": "2026-12-24T16:45:41.4692109Z"
-    }
-  ],
-  "nvme_ssd:1TB": [
-    {
-      "id": "hukd-5049661",
-      "price": 99.98,
-      "metric": 99.98,
-      "title": "Kioxia Exceria PLUS G4 1TB PCI-e 5.0 NVMe SSD ( Flash Deal / TLC / Upto 10000MB/s )",
-      "ts": "2026-11-27T20:20:56.1509166Z"
-    },
-    {
-      "id": "hukd-5050789",
-      "price": 175.99,
-      "metric": 175.99,
-      "title": "Samsung 9100 PRO 1TB Internal SSD - Free C&C (limited stores)",
-      "ts": "2026-11-28T18:59:41.0764302Z"
-    },
-    {
-      "id": "hukd-5051548",
-      "price": 119.99,
-      "metric": 119.99,
-      "title": "Kioxia Exceria PLUS G4 1TB M.2 PCIe Gen5.0 NVMe 3D BiCS SSD/Solid State Drive",
-      "ts": "2026-11-29T16:33:02.4661913Z"
-    },
-    {
-      "id": "hukd-5056257",
-      "price": 100.35,
-      "metric": 100.35,
-      "title": "Netac SSD NVMe M2 NV7000-T 1TB SSD PCIe4.0 M.2 2280/ 73400MB/S @ Netac Official Store",
-      "ts": "2026-12-04T19:28:31.9827349Z"
-    },
-    {
-      "id": "hukd-5059344",
-      "price": 139.0,
-      "metric": 139.0,
-      "title": "KLEVV CRAS C925G M.2 Internal SSD - 1 TB",
-      "ts": "2026-12-08T16:11:22.2520691Z"
-    },
-    {
-      "id": "hukd-5069632",
-      "price": 124.99,
-      "metric": 124.99,
-      "title": "Seagate FireCuda X1070 1TB M.2 SSD PCIe 4.0 NVMe",
-      "ts": "2026-12-19T21:44:11.3113251Z"
-    }
-  ],
-  "ddr5_ram:64GB": [
-    {
-      "id": "hukd-5058660",
-      "price": 530.53,
-      "metric": 8.29,
-      "title": "Corsair Vengeance RGB RS DDR5 64GB (2 x 32GB) Up To 5600MHz AMD Intel Ram",
-      "ts": "2026-12-08T04:50:56.5928227Z"
-    }
-  ],
-  "cpu:9700x": [
-    {
-      "id": "hukd-5059991",
-      "price": 175.58,
-      "metric": 175.58,
-      "title": "AMD New Ryzen 7 9700X Processor 5.5GHz 8-Core 16-Thread 40MB Cache 4NM TDP 65W Socket AM5 Gaming CPU Zen 5 with code - MTIME TRADER Store",
-      "ts": "2026-12-09T14:11:32.1078213Z"
-    }
-  ],
-  "motherboard:x870": [
-    {
-      "id": "hukd-5048425",
-      "price": 1599.99,
-      "metric": 1599.99,
-      "title": "Gigabyte RTX 5080 SFF Bundle with Gigabyte 850 PSU & X870 Motherboard",
-      "ts": "2026-11-26T20:15:46.9389399Z"
-    },
-    {
-      "id": "hukd-5060107",
-      "price": 188.6,
-      "metric": 188.6,
-      "title": "ASUS TUF Gaming X870-PRO WiFi7 Neo, ATX Motherboard, 16+2+1(80A), DDR5, PCIe 5.0, 4 M.2 Slots, WiFi 7, Realtek 5Gb, USB4-C 40 Gbps",
-      "ts": "2026-12-09T14:11:32.1078213Z"
-    }
-  ],
-  "ddr5_ram:32GB": [
-    {
-      "id": "hukd-5047870",
-      "price": 389.99,
-      "metric": 12.19,
-      "title": "V-Color Manta XSky RGB EXPO 32GB (2x16GB) DDR5 C30 6000MHz Dual Channel Kit - White - Free Delivery w/code",
-      "ts": "2026-11-26T11:17:08.185293Z"
-    },
-    {
-      "id": "hukd-5047798",
-      "price": 389.99,
-      "metric": 12.19,
-      "title": "V-Color Manta XSky RGB EXPO 32GB (2x16GB) DDR5 C30 6000MHz Dual Channel Kit - Black",
-      "ts": "2026-11-26T11:17:08.185293Z"
-    },
-    {
-      "id": "hukd-5049757",
-      "price": 399.98,
-      "metric": 12.5,
-      "title": "CORSAIR Vengeance RGB Grey 32GB 6000MHz DDR5 Dual Profile Memory Kit",
-      "ts": "2026-11-27T20:20:56.1509166Z"
-    },
-    {
-      "id": "hukd-5051123",
-      "price": 399.95,
-      "metric": 12.5,
-      "title": "KLEVV FIT V 32GB (2x16GB) 6000MHz CL28 DDR5 Dual Channel Kit - White - DDR5 RAM kit",
-      "ts": "2026-11-29T00:25:32.99589Z"
-    },
-    {
-      "id": "hukd-5052386",
-      "price": 379.99,
-      "metric": 11.87,
-      "title": "V-Color Manta 32GB (16GBx2) 6000MHz C30 DDR5 RAM",
-      "ts": "2026-11-30T14:53:17.2164093Z"
-    },
-    {
-      "id": "hukd-5062704",
-      "price": 379.99,
-      "metric": 11.87,
-      "title": "KLEVV BOLT V EXPO 32GB (2x16GB) 6000MHz C28 DDR5 Dual Channel Kit - Grey",
-      "ts": "2026-12-12T03:47:18.7140888Z"
-    },
-    {
-      "id": "hukd-5064883",
-      "price": 393.42,
-      "metric": 12.29,
-      "title": "CORSAIR Vengeance RGB DDR5 RAM 32GB (2x16GB) Up to 6400MHz",
-      "ts": "2026-12-15T08:19:55.0640543Z"
-    },
-    {
-      "id": "hukd-5065655",
-      "price": 368.99,
-      "metric": 11.53,
-      "title": "TeamGroup Vulcanα EXPO 32GB (2X16GB) DDR5 6000MHz",
-      "ts": "2026-12-16T03:48:59.1743327Z"
-    },
-    {
-      "id": "hukd-5046621",
-      "price": 398.99,
-      "metric": 12.47,
-      "title": "V-Color Manta XSky EXPO 32GB (2x16GB) DDR5 Ram CL28 6000MHz Dual Channel Kit - Black w/code",
-      "ts": "2026-12-25T20:56:30.5356740Z"
-    }
-  ],
-  "gpu:rtx 5060 ti": [
-    {
-      "id": "hukd-5050968",
-      "price": 396.8,
-      "metric": 396.8,
-      "title": "MSI GeForce RTX 5060 Ti 8G GAMING TRIO OC Graphics Card - RTX 5060 Ti GPU Sold by Amazon Resale (Used - Very Good Condition)",
-      "ts": "2026-11-28T18:59:41.0764302Z"
-    }
-  ],
-  "nvme_ssd:2TB": [
-    {
-      "id": "hukd-5053080",
-      "price": 220.99,
-      "metric": 110.5,
-      "title": "Fikwot FX991 2TB SSD, M.2 2280 NVMe SSD, PCIe Gen4x4, Up to 7100MB/s, HMB+SLC + 5% Prime young adults Cashback",
-      "ts": "2026-12-01T05:28:58.7807158Z"
-    },
-    {
-      "id": "hukd-5071602",
-      "price": 184.99,
-      "metric": 92.5,
-      "title": "2TB Corsair MP600 PRO PCIe Gen 4.0 x4 M.2 SSD up to 7000MB/s with Heatsink Refurb. 2 Years Warranty w/code at RealtimeDistribution",
-      "ts": "2026-12-22T11:55:57.124748Z"
-    }
-  ],
-  "gpu:rtx 5080": [
-    {
-      "id": "hukd-5049657",
-      "price": 1499.0,
-      "metric": 1499.0,
-      "title": "Palit GeForce RTX 5080 Infinity 3 — Powerful, Sleek Next-Gen Graphics Card",
-      "ts": "2026-11-27T20:20:56.1509166Z"
-    },
-    {
-      "id": "hukd-5049715",
-      "price": 1699.0,
-      "metric": 1699.0,
-      "title": "Gigabyte GeForce RTX 5080 AERO OC SFF 16g Graphics Card",
-      "ts": "2026-11-27T20:20:56.1509166Z"
-    },
-    {
-      "id": "hukd-5052285",
-      "price": 1736.41,
-      "metric": 1736.41,
-      "title": "MSI Gaming RTX 5080 16G Gaming Trio OC Graphics Card 16GB",
-      "ts": "2026-11-30T14:53:17.2164093Z"
-    }
-  ],
-  "ddr5_ram:16GB": [
-    {
-      "id": "hukd-5047360",
-      "price": 186.99,
-      "metric": 11.69,
-      "title": "KLEVV FIT V DDR5 6000MHz CL30 PC RAM - 16 GB",
-      "ts": "2026-11-26T02:26:03.830845Z"
-    },
-    {
-      "id": "hukd-5050852",
-      "price": 199.99,
-      "metric": 12.5,
-      "title": "TeamGroup Elite 16GB DDR5 4800MHz CL40 desktop RAM – low 1.1V, on-die ECC & lifetime warranty",
-      "ts": "2026-11-28T18:59:41.0764302Z"
-    },
-    {
-      "id": "hukd-5044189",
-      "price": 199.99,
-      "metric": 12.5,
-      "title": "V-Color Manta XSky RGB EXPO 16GB (2x8GB) DDR5 C30 6000MHz Dual Channel Kit - Black - With Code",
-      "ts": "2026-12-23T22:16:01.3481796Z"
-    }
-  ],
-  "motherboard:z890": [
-    {
-      "id": "hukd-5066424",
-      "price": 164.99,
-      "metric": 164.99,
-      "title": "ASUS ROG Strix Z890-F Gaming WiFi Motherboard",
-      "ts": "2026-12-16T14:56:30.535207Z"
-    },
-    {
-      "id": "hukd-5068463",
-      "price": 162.28,
-      "metric": 162.28,
-      "title": "MSI MAG Z890 TOMAHAWK WIFI (LGA 1851) DDR5 ATX Motherboard - JoyPlus price",
-      "ts": "2026-12-18T15:24:11.6256517Z"
+      "id": "hukd-5051982",
+      "price": 579.98,
+      "metric": 579.98,
+      "title": "[Pre-order] ASUS Radeon RX 9060 XT DUAL 16GB + ASUS ROG STRIX B550-A GAMING Bundle",
+      "ts": "2026-11-30T03:55:37.1349755Z"
     }
   ],
   "motherboard": [
@@ -393,29 +94,89 @@
       "ts": "2026-12-25T15:47:20.4286804Z"
     }
   ],
-  "gpu:rx 9070 xt": [
+  "gpu:rx 9070": [
     {
-      "id": "hukd-5049457",
-      "price": 829.99,
-      "metric": 829.99,
-      "title": "ASUS AMD Radeon RX 9070 XT Prime OC 16GB GDDR6 Graphics Card",
+      "id": "hukd-5048968",
+      "price": 584.29,
+      "metric": 584.29,
+      "title": "PowerColor Reaper AMD Radeon RX 9070 GRE 12GB GDDR6 Shipper / Seller Amazon Global",
       "ts": "2026-11-27T11:43:31.1755683Z"
     },
     {
-      "id": "hukd-5050279",
-      "price": 799.99,
-      "metric": 799.99,
-      "title": "XFX Radeon RX 9070 XT Swift 16GB GDDR6 Graphics Card",
+      "id": "hukd-5050343",
+      "price": 767.99,
+      "metric": 767.99,
+      "title": "ASUS AMD Radeon RX 9070 PRIME OC RDNA4 16GB GDDR6 Graphics Card",
       "ts": "2026-11-28T02:53:17.4695319Z"
     }
   ],
-  "ddr5_ram:128GB": [
+  "cpu:9950x3d": [
     {
-      "id": "hukd-5051655",
-      "price": 2189.99,
-      "metric": 17.11,
-      "title": "Kingston Fury Beast 128GB (2x64GB) 5600MT/S DDR5 Memory Kit",
-      "ts": "2026-11-29T16:33:02.4661913Z"
+      "id": "hukd-5052444",
+      "price": 473.99,
+      "metric": 473.99,
+      "title": "AMD Ryzen 9 9950X3D 16C CPU Processor ( 3D VCache / Retail / 3 Year Warranty )",
+      "ts": "2026-11-30T14:53:17.2164093Z"
+    }
+  ],
+  "motherboard:b850": [
+    {
+      "id": "hukd-5047901",
+      "price": 156.99,
+      "metric": 156.99,
+      "title": "GIGABYTE B850 AORUS ELITE WIFI7 ICE Motherboard - AMD Ryzen 9000 Series CPUs, 14+2+2 Phases - 5% Cashback w/ Prime Young adults",
+      "ts": "2026-11-26T20:15:46.9389399Z"
+    },
+    {
+      "id": "hukd-5047930",
+      "price": 129.99,
+      "metric": 129.99,
+      "title": "ASUS TUF Gaming B850-E WiFi, AMD ATX Motherboard - 5% Cashback w/ prime young adults",
+      "ts": "2026-11-26T20:15:46.9389399Z"
+    },
+    {
+      "id": "hukd-5049190",
+      "price": 134.84,
+      "metric": 134.84,
+      "title": "ASUS TUF GAMING B850-PLUS WIFI AMD ATX Motherboard - Sold by Amazon EU - Delayed Dispatch",
+      "ts": "2026-11-27T11:43:31.1755683Z"
+    },
+    {
+      "id": "hukd-5066642",
+      "price": 96.53,
+      "metric": 96.53,
+      "title": "ASUS PRIME B850-PLUS WIFI, AMD ATX Motherboard",
+      "ts": "2026-12-16T14:56:30.535207Z"
+    },
+    {
+      "id": "hukd-5072033",
+      "price": 83.15,
+      "metric": 83.15,
+      "title": "ASUS PRIME B850-PLUS-CSM Motherboard ( AMD Socket AM5 / PCI-e 5.0 / 2.5GbE / DDR5 )",
+      "ts": "2026-12-22T23:35:59.9875018Z"
+    }
+  ],
+  "nvme_ssd:4TB+": [
+    {
+      "id": "hukd-5047320",
+      "price": 417.35,
+      "metric": 104.34,
+      "title": "Acer Predator GM7000 Heatsink 4TB SSD, Gen4, NVMe M.2 SSD, DRAM, Up to 7400 MB/s, - Prime Exclusive - Sold by BIWIN Tech / FBA",
+      "ts": "2026-11-26T02:26:03.830845Z"
+    },
+    {
+      "id": "hukd-5050835",
+      "price": 419.99,
+      "metric": 105.0,
+      "title": "WD Blue SN5000 4TB Gen 4 NVMe SSD – 5,500MB/s Reads, 5-Yr Warranty",
+      "ts": "2026-11-28T18:59:41.0764302Z"
+    },
+    {
+      "id": "hukd-5073410",
+      "price": 465.34,
+      "metric": 116.34,
+      "title": "Kingston Technology NV3 4TB M.2 2280 NVMe SSD",
+      "ts": "2026-12-24T16:45:41.4692109Z"
     }
   ],
   "gpu:rtx 5070 ti": [
@@ -441,52 +202,133 @@
       "ts": "2026-12-12T03:47:18.7140888Z"
     }
   ],
-  "cpu:9600x": [
+  "ddr5_ram:128GB": [
     {
-      "id": "hukd-5049427",
-      "price": 120.73,
-      "metric": 120.73,
-      "title": "AMD Ryzen 5 9600X CPU 6 cores 12 threads AM5 CPU - Tray, no Fan w/code (£112.73 w/PP) @ CAMHTOO LTD Store [UK Stock]",
-      "ts": "2026-11-27T11:43:31.1755683Z"
-    },
-    {
-      "id": "hukd-5059481",
-      "price": 124.02,
-      "metric": 124.02,
-      "title": "AMD 9600X NEW Ryzen 5 R5 Processor Socket AM5 CPU w/code sold by MTIME TRADER Store",
-      "ts": "2026-12-09T01:54:13.618394Z"
+      "id": "hukd-5051655",
+      "price": 2189.99,
+      "metric": 17.11,
+      "title": "Kingston Fury Beast 128GB (2x64GB) 5600MT/S DDR5 Memory Kit",
+      "ts": "2026-11-29T16:33:02.4661913Z"
     }
   ],
-  "cpu:9950x": [
+  "cpu:7800x3d": [
     {
-      "id": "hukd-5052183",
-      "price": 316.72,
-      "metric": 316.72,
-      "title": "Ryzen 9 9950X AMD CPU16-Core 32-Thread DDR5 4NM L3=64M 4.3GHz Processor 170W Socket AM5 R9 9950X (No Fan) - w/Code & PayPal - CAMHTOO Store",
+      "id": "hukd-5053071",
+      "price": 222.12,
+      "metric": 222.12,
+      "title": "AMD Ryzen 7 7800X3D CPU Processor w/voucher ( Retail with 3 year warranty /8C / Socket AM5 / 3D VCache )",
+      "ts": "2026-12-01T05:28:58.7807158Z"
+    },
+    {
+      "id": "hukd-5058421",
+      "price": 187.64,
+      "metric": 187.64,
+      "title": "RYZEN 7 7800X3D NEW AMD CPU Gaming Processor AMD R7 7800X3D 8-Core 16-Thread with code - MTIME TRADER Store",
+      "ts": "2026-12-07T15:57:16.3820635Z"
+    }
+  ],
+  "ddr5_ram:16GB": [
+    {
+      "id": "hukd-5047360",
+      "price": 186.99,
+      "metric": 11.69,
+      "title": "KLEVV FIT V DDR5 6000MHz CL30 PC RAM - 16 GB",
+      "ts": "2026-11-26T02:26:03.830845Z"
+    },
+    {
+      "id": "hukd-5050852",
+      "price": 199.99,
+      "metric": 12.5,
+      "title": "TeamGroup Elite 16GB DDR5 4800MHz CL40 desktop RAM – low 1.1V, on-die ECC & lifetime warranty",
+      "ts": "2026-11-28T18:59:41.0764302Z"
+    },
+    {
+      "id": "hukd-5044189",
+      "price": 199.99,
+      "metric": 12.5,
+      "title": "V-Color Manta XSky RGB EXPO 16GB (2x8GB) DDR5 C30 6000MHz Dual Channel Kit - Black - With Code",
+      "ts": "2026-12-23T22:16:01.3481796Z"
+    }
+  ],
+  "ddr5_ram:32GB": [
+    {
+      "id": "hukd-5047870",
+      "price": 389.99,
+      "metric": 12.19,
+      "title": "V-Color Manta XSky RGB EXPO 32GB (2x16GB) DDR5 C30 6000MHz Dual Channel Kit - White - Free Delivery w/code",
+      "ts": "2026-11-26T11:17:08.185293Z"
+    },
+    {
+      "id": "hukd-5047798",
+      "price": 389.99,
+      "metric": 12.19,
+      "title": "V-Color Manta XSky RGB EXPO 32GB (2x16GB) DDR5 C30 6000MHz Dual Channel Kit - Black",
+      "ts": "2026-11-26T11:17:08.185293Z"
+    },
+    {
+      "id": "hukd-5049757",
+      "price": 399.98,
+      "metric": 12.5,
+      "title": "CORSAIR Vengeance RGB Grey 32GB 6000MHz DDR5 Dual Profile Memory Kit",
+      "ts": "2026-11-27T20:20:56.1509166Z"
+    },
+    {
+      "id": "hukd-5051123",
+      "price": 399.95,
+      "metric": 12.5,
+      "title": "KLEVV FIT V 32GB (2x16GB) 6000MHz CL28 DDR5 Dual Channel Kit - White - DDR5 RAM kit",
+      "ts": "2026-11-29T00:25:32.99589Z"
+    },
+    {
+      "id": "hukd-5052386",
+      "price": 379.99,
+      "metric": 11.87,
+      "title": "V-Color Manta 32GB (16GBx2) 6000MHz C30 DDR5 RAM",
       "ts": "2026-11-30T14:53:17.2164093Z"
     },
     {
-      "id": "hukd-5059326",
-      "price": 288.73,
-      "metric": 288.73,
-      "title": "Ryzen 9 9950X AMD CPU16-Core 32-Thread DDR5 4NM L3=64M 4.3GHz Processor 170W Socket AM5 without Fan w/code @ CAMHTOO LTD [UK stock]",
-      "ts": "2026-12-08T16:11:22.2520691Z"
-    }
-  ],
-  "gpu:rx 9060 xt": [
-    {
-      "id": "hukd-5048985",
-      "price": 609.0,
-      "metric": 609.0,
-      "title": "Sapphire AMD Radeon RX 9060 XT NITRO+ 16GB Graphics Card",
-      "ts": "2026-11-27T11:43:31.1755683Z"
+      "id": "hukd-5062704",
+      "price": 379.99,
+      "metric": 11.87,
+      "title": "KLEVV BOLT V EXPO 32GB (2x16GB) 6000MHz C28 DDR5 Dual Channel Kit - Grey",
+      "ts": "2026-12-12T03:47:18.7140888Z"
     },
     {
-      "id": "hukd-5051982",
-      "price": 579.98,
-      "metric": 579.98,
-      "title": "[Pre-order] ASUS Radeon RX 9060 XT DUAL 16GB + ASUS ROG STRIX B550-A GAMING Bundle",
-      "ts": "2026-11-30T03:55:37.1349755Z"
+      "id": "hukd-5064883",
+      "price": 393.42,
+      "metric": 12.29,
+      "title": "CORSAIR Vengeance RGB DDR5 RAM 32GB (2x16GB) Up to 6400MHz",
+      "ts": "2026-12-15T08:19:55.0640543Z"
+    },
+    {
+      "id": "hukd-5065655",
+      "price": 368.99,
+      "metric": 11.53,
+      "title": "TeamGroup Vulcanα EXPO 32GB (2X16GB) DDR5 6000MHz",
+      "ts": "2026-12-16T03:48:59.1743327Z"
+    },
+    {
+      "id": "hukd-5046621",
+      "price": 398.99,
+      "metric": 12.47,
+      "title": "V-Color Manta XSky EXPO 32GB (2x16GB) DDR5 Ram CL28 6000MHz Dual Channel Kit - Black w/code",
+      "ts": "2026-12-25T20:56:30.535674Z"
+    }
+  ],
+  "motherboard:z890": [
+    {
+      "id": "hukd-5066424",
+      "price": 164.99,
+      "metric": 164.99,
+      "title": "ASUS ROG Strix Z890-F Gaming WiFi Motherboard",
+      "ts": "2026-12-16T14:56:30.535207Z"
+    },
+    {
+      "id": "hukd-5068463",
+      "price": 162.28,
+      "metric": 162.28,
+      "title": "MSI MAG Z890 TOMAHAWK WIFI (LGA 1851) DDR5 ATX Motherboard - JoyPlus price",
+      "ts": "2026-12-18T15:24:11.6256517Z"
     }
   ],
   "cpu": [
@@ -540,27 +382,153 @@
       "ts": "2026-12-24T02:43:40.171642Z"
     }
   ],
-  "cpu:9800x3d": [
+  "cpu:9600x": [
     {
-      "id": "hukd-5047739",
-      "price": 221.67,
-      "metric": 221.67,
-      "title": "AMD Ryzen 7 9800X3D New Processor , 3D V-Cache 8C/16T 120W up to 5.2 GHz, L3=96M (with code) sold by CAMHTOO LTD Store",
-      "ts": "2026-11-26T11:17:08.185293Z"
+      "id": "hukd-5049427",
+      "price": 120.73,
+      "metric": 120.73,
+      "title": "AMD Ryzen 5 9600X CPU 6 cores 12 threads AM5 CPU - Tray, no Fan w/code (£112.73 w/PP) @ CAMHTOO LTD Store [UK Stock]",
+      "ts": "2026-11-27T11:43:31.1755683Z"
     },
     {
-      "id": "hukd-5047745",
-      "price": 221.98,
-      "metric": 221.98,
-      "title": "AMD Ryzen 7 9800X3D CPU Processor - £213.98 with PayPal ( 8C / Socket AM5 / 3D VCache / Tray ) w/code @ CAMHTOO LTD Store(UK Despatch)",
-      "ts": "2026-11-26T11:17:08.185293Z"
+      "id": "hukd-5059481",
+      "price": 124.02,
+      "metric": 124.02,
+      "title": "AMD 9600X NEW Ryzen 5 R5 Processor Socket AM5 CPU w/code sold by MTIME TRADER Store",
+      "ts": "2026-12-09T01:54:13.618394Z"
+    }
+  ],
+  "cpu:9700x": [
+    {
+      "id": "hukd-5059991",
+      "price": 175.58,
+      "metric": 175.58,
+      "title": "AMD New Ryzen 7 9700X Processor 5.5GHz 8-Core 16-Thread 40MB Cache 4NM TDP 65W Socket AM5 Gaming CPU Zen 5 with code - MTIME TRADER Store",
+      "ts": "2026-12-09T14:11:32.1078213Z"
+    }
+  ],
+  "gpu:rtx 5080": [
+    {
+      "id": "hukd-5049657",
+      "price": 1499.0,
+      "metric": 1499.0,
+      "title": "Palit GeForce RTX 5080 Infinity 3 — Powerful, Sleek Next-Gen Graphics Card",
+      "ts": "2026-11-27T20:20:56.1509166Z"
     },
     {
-      "id": "hukd-5048813",
-      "price": 291.6,
-      "metric": 291.6,
-      "title": "AMD Ryzen 7 9800X3D CPU Processor ( Retail / 3 year warranty )",
-      "ts": "2026-11-27T02:55:23.8864567Z"
+      "id": "hukd-5049715",
+      "price": 1699.0,
+      "metric": 1699.0,
+      "title": "Gigabyte GeForce RTX 5080 AERO OC SFF 16g Graphics Card",
+      "ts": "2026-11-27T20:20:56.1509166Z"
+    },
+    {
+      "id": "hukd-5052285",
+      "price": 1736.41,
+      "metric": 1736.41,
+      "title": "MSI Gaming RTX 5080 16G Gaming Trio OC Graphics Card 16GB",
+      "ts": "2026-11-30T14:53:17.2164093Z"
+    }
+  ],
+  "nvme_ssd:1TB": [
+    {
+      "id": "hukd-5049661",
+      "price": 99.98,
+      "metric": 99.98,
+      "title": "Kioxia Exceria PLUS G4 1TB PCI-e 5.0 NVMe SSD ( Flash Deal / TLC / Upto 10000MB/s )",
+      "ts": "2026-11-27T20:20:56.1509166Z"
+    },
+    {
+      "id": "hukd-5050789",
+      "price": 175.99,
+      "metric": 175.99,
+      "title": "Samsung 9100 PRO 1TB Internal SSD - Free C&C (limited stores)",
+      "ts": "2026-11-28T18:59:41.0764302Z"
+    },
+    {
+      "id": "hukd-5051548",
+      "price": 119.99,
+      "metric": 119.99,
+      "title": "Kioxia Exceria PLUS G4 1TB M.2 PCIe Gen5.0 NVMe 3D BiCS SSD/Solid State Drive",
+      "ts": "2026-11-29T16:33:02.4661913Z"
+    },
+    {
+      "id": "hukd-5056257",
+      "price": 100.35,
+      "metric": 100.35,
+      "title": "Netac SSD NVMe M2 NV7000-T 1TB SSD PCIe4.0 M.2 2280/ 73400MB/S @ Netac Official Store",
+      "ts": "2026-12-04T19:28:31.9827349Z"
+    },
+    {
+      "id": "hukd-5059344",
+      "price": 139.0,
+      "metric": 139.0,
+      "title": "KLEVV CRAS C925G M.2 Internal SSD - 1 TB",
+      "ts": "2026-12-08T16:11:22.2520691Z"
+    },
+    {
+      "id": "hukd-5069632",
+      "price": 124.99,
+      "metric": 124.99,
+      "title": "Seagate FireCuda X1070 1TB M.2 SSD PCIe 4.0 NVMe",
+      "ts": "2026-12-19T21:44:11.3113251Z"
+    }
+  ],
+  "nvme_ssd:2TB": [
+    {
+      "id": "hukd-5053080",
+      "price": 220.99,
+      "metric": 110.5,
+      "title": "Fikwot FX991 2TB SSD, M.2 2280 NVMe SSD, PCIe Gen4x4, Up to 7100MB/s, HMB+SLC + 5% Prime young adults Cashback",
+      "ts": "2026-12-01T05:28:58.7807158Z"
+    },
+    {
+      "id": "hukd-5071602",
+      "price": 184.99,
+      "metric": 92.5,
+      "title": "2TB Corsair MP600 PRO PCIe Gen 4.0 x4 M.2 SSD up to 7000MB/s with Heatsink Refurb. 2 Years Warranty w/code at RealtimeDistribution",
+      "ts": "2026-12-22T11:55:57.124748Z"
+    }
+  ],
+  "gpu:rx 9070 xt": [
+    {
+      "id": "hukd-5049457",
+      "price": 829.99,
+      "metric": 829.99,
+      "title": "ASUS AMD Radeon RX 9070 XT Prime OC 16GB GDDR6 Graphics Card",
+      "ts": "2026-11-27T11:43:31.1755683Z"
+    },
+    {
+      "id": "hukd-5050279",
+      "price": 799.99,
+      "metric": 799.99,
+      "title": "XFX Radeon RX 9070 XT Swift 16GB GDDR6 Graphics Card",
+      "ts": "2026-11-28T02:53:17.4695319Z"
+    }
+  ],
+  "gpu:rtx 5060 ti": [
+    {
+      "id": "hukd-5050968",
+      "price": 396.8,
+      "metric": 396.8,
+      "title": "MSI GeForce RTX 5060 Ti 8G GAMING TRIO OC Graphics Card - RTX 5060 Ti GPU Sold by Amazon Resale (Used - Very Good Condition)",
+      "ts": "2026-11-28T18:59:41.0764302Z"
+    }
+  ],
+  "motherboard:x870": [
+    {
+      "id": "hukd-5048425",
+      "price": 1599.99,
+      "metric": 1599.99,
+      "title": "Gigabyte RTX 5080 SFF Bundle with Gigabyte 850 PSU & X870 Motherboard",
+      "ts": "2026-11-26T20:15:46.9389399Z"
+    },
+    {
+      "id": "hukd-5060107",
+      "price": 188.6,
+      "metric": 188.6,
+      "title": "ASUS TUF Gaming X870-PRO WiFi7 Neo, ATX Motherboard, 16+2+1(80A), DDR5, PCIe 5.0, 4 M.2 Slots, WiFi 7, Realtek 5Gb, USB4-C 40 Gbps",
+      "ts": "2026-12-09T14:11:32.1078213Z"
     }
   ],
   "gpu:rtx 5070": [
@@ -584,6 +552,54 @@
       "metric": 631.35,
       "title": "PNY GeForce RTX 5070 12GB Slim Dual Fan 2-Slot SFF-ready Graphics Card - 5% Cashback with Prime Young adults",
       "ts": "2026-12-05T02:00:09.3880147Z"
+    }
+  ],
+  "ddr5_ram:64GB": [
+    {
+      "id": "hukd-5058660",
+      "price": 530.53,
+      "metric": 8.29,
+      "title": "Corsair Vengeance RGB RS DDR5 64GB (2 x 32GB) Up To 5600MHz AMD Intel Ram",
+      "ts": "2026-12-08T04:50:56.5928227Z"
+    }
+  ],
+  "cpu:9800x3d": [
+    {
+      "id": "hukd-5047739",
+      "price": 221.67,
+      "metric": 221.67,
+      "title": "AMD Ryzen 7 9800X3D New Processor , 3D V-Cache 8C/16T 120W up to 5.2 GHz, L3=96M (with code) sold by CAMHTOO LTD Store",
+      "ts": "2026-11-26T11:17:08.185293Z"
+    },
+    {
+      "id": "hukd-5047745",
+      "price": 221.98,
+      "metric": 221.98,
+      "title": "AMD Ryzen 7 9800X3D CPU Processor - £213.98 with PayPal ( 8C / Socket AM5 / 3D VCache / Tray ) w/code @ CAMHTOO LTD Store(UK Despatch)",
+      "ts": "2026-11-26T11:17:08.185293Z"
+    },
+    {
+      "id": "hukd-5048813",
+      "price": 291.6,
+      "metric": 291.6,
+      "title": "AMD Ryzen 7 9800X3D CPU Processor ( Retail / 3 year warranty )",
+      "ts": "2026-11-27T02:55:23.8864567Z"
+    }
+  ],
+  "cpu:9950x": [
+    {
+      "id": "hukd-5052183",
+      "price": 316.72,
+      "metric": 316.72,
+      "title": "Ryzen 9 9950X AMD CPU16-Core 32-Thread DDR5 4NM L3=64M 4.3GHz Processor 170W Socket AM5 R9 9950X (No Fan) - w/Code & PayPal - CAMHTOO Store",
+      "ts": "2026-11-30T14:53:17.2164093Z"
+    },
+    {
+      "id": "hukd-5059326",
+      "price": 288.73,
+      "metric": 288.73,
+      "title": "Ryzen 9 9950X AMD CPU16-Core 32-Thread DDR5 4NM L3=64M 4.3GHz Processor 170W Socket AM5 without Fan w/code @ CAMHTOO LTD [UK stock]",
+      "ts": "2026-12-08T16:11:22.2520691Z"
     }
   ],
   "gpu": [
@@ -621,22 +637,6 @@
       "metric": 239.99,
       "title": "PowerColor AMD Radeon RX 7600 Fighter 8GB Graphics Card",
       "ts": "2026-12-16T22:29:56.3508962Z"
-    }
-  ],
-  "cpu:7800x3d": [
-    {
-      "id": "hukd-5053071",
-      "price": 222.12,
-      "metric": 222.12,
-      "title": "AMD Ryzen 7 7800X3D CPU Processor w/voucher ( Retail with 3 year warranty /8C / Socket AM5 / 3D VCache )",
-      "ts": "2026-12-01T05:28:58.7807158Z"
-    },
-    {
-      "id": "hukd-5058421",
-      "price": 187.64,
-      "metric": 187.64,
-      "title": "RYZEN 7 7800X3D NEW AMD CPU Gaming Processor AMD R7 7800X3D 8-Core 16-Thread with code - MTIME TRADER Store",
-      "ts": "2026-12-07T15:57:16.3820635Z"
     }
   ]
 }
